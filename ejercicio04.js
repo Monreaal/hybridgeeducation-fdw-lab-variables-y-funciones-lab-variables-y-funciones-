@@ -5,6 +5,7 @@
 function saludar(nombre) {
     return `Hola, ${nombre}!`; 
 }
+console.log(saludar("Joaquin")); // Esto imprimirá "Hola, Joaquin!" en la consola
 
 // Exporta la función para que pueda ser utilizada en las pruebas
 module.exports = {

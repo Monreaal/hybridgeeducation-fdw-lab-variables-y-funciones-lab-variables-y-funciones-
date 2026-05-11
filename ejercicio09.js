@@ -6,7 +6,7 @@ function calcularPromedio(n1, n2, n3, n4, n5) {
     promedio=(n1 + n2 + n3 + n4 + n5) / 5;
     return promedio;
 }
-
+console.log(calcularPromedio(10, 20, 30, 40, 50)); // Debería retornar 30
 // Exporta la función para que pueda ser utilizada en las pruebas
 module.exports = {
     calcularPromedio
